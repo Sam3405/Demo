@@ -10,3 +10,4 @@
 2024-11-20 10:35:40 — Add unit tests for service layer
 2024-11-22 15:32:47 — Refactor service layer logic
 2024-11-22 16:20:46 — Fix CORS issue
+2024-11-22 13:53:52 — Enhance security config in Spring Boot
