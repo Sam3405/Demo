@@ -12,3 +12,4 @@
 2024-11-22 16:20:46 — Fix CORS issue
 2024-11-22 13:53:52 — Enhance security config in Spring Boot
 2024-11-22 12:54:21 — Fix CSS alignment issue
+2024-11-27 11:37:52 — Add reusable UI component
