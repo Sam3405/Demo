@@ -17,3 +17,4 @@
 2024-11-27 11:41:58 — Implement new feature in UI component
 2024-11-27 12:31:30 — Update Swagger documentation
 2024-12-03 11:47:08 — Add integration test for API endpoint
+2024-12-03 12:27:42 — Add validation for request DTO
