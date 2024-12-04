@@ -19,3 +19,4 @@
 2024-12-03 11:47:08 — Add integration test for API endpoint
 2024-12-03 12:27:42 — Add validation for request DTO
 2024-12-03 16:39:34 — Add reusable UI component
+2024-12-04 15:29:02 — Improve exception handling
