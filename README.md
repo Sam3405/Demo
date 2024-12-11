@@ -34,3 +34,4 @@
 2024-12-11 17:39:27 — Add validation for request DTO
 2024-12-11 11:06:57 — Code cleanup and formatting
 2024-12-11 16:26:25 — Improve exception handling
+2024-12-11 18:46:49 — Fix build issue in Maven project
