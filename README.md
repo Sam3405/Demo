@@ -36,3 +36,4 @@
 2024-12-11 16:26:25 — Improve exception handling
 2024-12-11 18:46:49 — Fix build issue in Maven project
 2024-12-11 11:04:19 — Improve exception handling
+2024-12-11 10:07:54 — Update Swagger documentation
