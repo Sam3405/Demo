@@ -31,3 +31,4 @@
 2024-12-05 11:30:08 — Update package versions
 2024-12-05 11:02:46 — Add reusable UI component
 2024-12-05 14:00:34 — Enhance security config in Spring Boot
+2024-12-11 17:39:27 — Add validation for request DTO
