@@ -42,3 +42,4 @@
 2024-12-13 15:10:56 — Refactor service layer logic
 2024-12-13 16:46:58 — Add validation for request DTO
 2024-12-13 14:54:34 — Code cleanup and formatting
+2024-12-13 17:37:35 — Refactor repository queries
