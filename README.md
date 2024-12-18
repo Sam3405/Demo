@@ -49,3 +49,4 @@
 2024-12-13 17:35:02 — Add integration test for API endpoint
 2024-12-17 10:10:20 — Update JPA entity mappings
 2024-12-18 10:34:42 — Improve logging for debugging
+2024-12-18 15:35:53 — Refactor repository queries
