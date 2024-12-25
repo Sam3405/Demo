@@ -70,3 +70,4 @@
 2024-12-24 18:37:44 — Improve exception handling
 2024-12-24 10:02:54 — Refactor service layer logic
 2024-12-25 16:49:24 — Add unit tests for service layer
+2024-12-25 18:47:30 — Fix CORS issue
