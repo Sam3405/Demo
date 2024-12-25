@@ -75,3 +75,4 @@
 2024-12-25 10:30:14 — Improve exception handling
 2024-12-25 15:22:50 — Add validation for request DTO
 2024-12-25 13:40:30 — Fix null pointer issue in controller
+2024-12-25 17:52:17 — Refactor service layer logic
