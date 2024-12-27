@@ -86,3 +86,4 @@
 2024-12-26 11:30:06 — Update JPA entity mappings
 2024-12-26 17:48:28 — Fix CSS alignment issue
 2024-12-26 11:16:50 — Fix build issue in Maven project
+2024-12-27 11:29:38 — Add integration test for API endpoint
