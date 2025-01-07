@@ -106,3 +106,4 @@
 2025-01-07 13:17:06 — Refactor repository queries
 2025-01-07 17:35:28 — Refactor repository queries
 2025-01-07 10:04:41 — Add unit tests for service layer
+2025-01-07 16:33:22 — Add validation for request DTO
