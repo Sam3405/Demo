@@ -102,3 +102,4 @@
 2025-01-02 17:50:27 — Update JPA entity mappings
 2025-01-03 17:51:57 — Add validation for request DTO
 2025-01-07 12:50:27 — Enhance security config in Spring Boot
+2025-01-07 11:58:00 — Refactor repository queries
