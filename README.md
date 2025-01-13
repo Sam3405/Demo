@@ -115,3 +115,4 @@
 2025-01-10 18:17:57 — Add unit tests for service layer
 2025-01-10 16:27:32 — Add unit tests for service layer
 2025-01-10 15:55:02 — Update package versions
+2025-01-13 14:47:52 — Refactor repository queries
