@@ -124,3 +124,4 @@
 2025-01-17 17:14:12 — Update package versions
 2025-01-17 12:16:42 — Add validation for request DTO
 2025-01-17 11:32:10 — Fix build issue in Maven project
+2025-01-20 14:28:53 — Update JPA entity mappings
