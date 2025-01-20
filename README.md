@@ -126,3 +126,4 @@
 2025-01-17 11:32:10 — Fix build issue in Maven project
 2025-01-20 14:28:53 — Update JPA entity mappings
 2025-01-20 11:34:27 — Add integration test for API endpoint
+2025-01-20 17:17:26 — Fix CORS issue
