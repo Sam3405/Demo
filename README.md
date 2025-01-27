@@ -145,3 +145,4 @@
 2025-01-27 12:32:24 — Add validation for request DTO
 2025-01-27 11:34:06 — Add unit tests for service layer
 2025-01-27 16:32:02 — Refactor repository queries
+2025-01-27 15:16:59 — Fix CORS issue
