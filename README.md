@@ -147,3 +147,4 @@
 2025-01-27 16:32:02 — Refactor repository queries
 2025-01-27 15:16:59 — Fix CORS issue
 2025-01-27 11:16:01 — Code cleanup and formatting
+2025-01-27 15:36:01 — Update Swagger documentation
