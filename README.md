@@ -153,3 +153,4 @@
 2025-01-30 14:26:29 — Add integration test for API endpoint
 2025-01-30 11:52:47 — Improve logging for debugging
 2025-01-30 10:20:58 — Fix CSS alignment issue
+2025-01-30 18:50:04 — Add validation for request DTO
