@@ -151,3 +151,4 @@
 2025-01-30 12:41:54 — Fix build issue in Maven project
 2025-01-30 12:06:44 — Add unit tests for service layer
 2025-01-30 14:26:29 — Add integration test for API endpoint
+2025-01-30 11:52:47 — Improve logging for debugging
