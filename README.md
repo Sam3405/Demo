@@ -161,3 +161,4 @@
 2025-01-31 14:34:57 — Add unit tests for service layer
 2025-01-31 16:13:41 — Add validation for request DTO
 2025-01-31 11:05:56 — Add unit tests for service layer
+2025-02-04 16:46:25 — Refactor service layer logic
