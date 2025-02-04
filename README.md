@@ -163,3 +163,4 @@
 2025-01-31 11:05:56 — Add unit tests for service layer
 2025-02-04 16:46:25 — Refactor service layer logic
 2025-02-04 17:05:32 — Improve logging for debugging
+2025-02-04 16:02:28 — Update JPA entity mappings
