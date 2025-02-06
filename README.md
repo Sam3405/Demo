@@ -181,3 +181,4 @@
 2025-02-06 11:54:25 — Fix CSS alignment issue
 2025-02-06 10:26:35 — Optimize REST API response
 2025-02-06 12:48:34 — Update JPA entity mappings
+2025-02-06 12:46:22 — Improve exception handling
