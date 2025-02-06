@@ -176,3 +176,4 @@
 2025-02-05 17:48:33 — Update Swagger documentation
 2025-02-06 14:11:15 — Add validation for request DTO
 2025-02-06 10:03:21 — Update package versions
+2025-02-06 14:33:47 — Add validation for request DTO
