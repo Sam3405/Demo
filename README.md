@@ -193,3 +193,4 @@
 2025-02-14 12:46:01 — Refactor service layer logic
 2025-02-14 10:00:01 — Fix build issue in Maven project
 2025-02-14 15:18:52 — Update JPA entity mappings
+2025-02-14 13:19:07 — Improve exception handling
