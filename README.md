@@ -222,3 +222,4 @@
 2025-02-28 11:46:46 — Update package versions
 2025-03-06 18:32:08 — Fix CORS issue
 2025-03-07 18:48:23 — Add unit tests for service layer
+2025-03-07 11:08:56 — Refactor repository queries
