@@ -227,3 +227,4 @@
 2025-03-12 14:40:37 — Refactor repository queries
 2025-03-13 13:19:09 — Update JPA entity mappings
 2025-03-13 11:09:53 — Add unit tests for service layer
+2025-03-13 13:23:57 — Improve logging for debugging
