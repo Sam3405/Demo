@@ -238,3 +238,4 @@
 2025-03-14 10:57:09 — Update package versions
 2025-03-14 12:26:25 — Fix CORS issue
 2025-03-14 14:03:58 — Improve logging for debugging
+2025-03-14 10:10:22 — Update JPA entity mappings
