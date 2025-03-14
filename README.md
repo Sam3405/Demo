@@ -237,3 +237,4 @@
 2025-03-14 15:20:57 — Update package versions
 2025-03-14 10:57:09 — Update package versions
 2025-03-14 12:26:25 — Fix CORS issue
+2025-03-14 14:03:58 — Improve logging for debugging
