@@ -240,3 +240,4 @@
 2025-03-14 14:03:58 — Improve logging for debugging
 2025-03-14 10:10:22 — Update JPA entity mappings
 2025-03-14 10:01:35 — Implement new feature in UI component
+2025-03-17 13:48:52 — Add validation for request DTO
