@@ -262,3 +262,4 @@
 2025-03-19 12:23:48 — Add reusable UI component
 2025-03-19 14:52:33 — Improve exception handling
 2025-03-19 17:23:16 — Enhance security config in Spring Boot
+2025-03-20 13:30:07 — Update JPA entity mappings
