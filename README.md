@@ -268,3 +268,4 @@
 2025-03-20 18:02:48 — Fix null pointer issue in controller
 2025-03-20 11:47:53 — Improve exception handling
 2025-03-20 17:06:18 — Fix CORS issue
+2025-03-20 10:34:11 — Improve logging for debugging
