@@ -272,3 +272,4 @@
 2025-03-20 14:34:55 — Update package versions
 2025-03-20 12:37:24 — Fix null pointer issue in controller
 2025-03-24 16:16:37 — Update JPA entity mappings
+2025-03-24 15:42:33 — Fix build issue in Maven project
