@@ -306,3 +306,4 @@
 2025-04-01 11:30:21 — Refactor service layer logic
 2025-04-01 15:04:30 — Code cleanup and formatting
 2025-04-02 12:18:13 — Update JPA entity mappings
+2025-04-02 10:12:52 — Update JPA entity mappings
