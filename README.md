@@ -308,3 +308,4 @@
 2025-04-02 12:18:13 — Update JPA entity mappings
 2025-04-02 10:12:52 — Update JPA entity mappings
 2025-04-02 10:12:22 — Enhance security config in Spring Boot
+2025-04-02 10:36:46 — Improve exception handling
