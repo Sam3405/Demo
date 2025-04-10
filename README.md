@@ -329,3 +329,4 @@
 2025-04-09 15:00:21 — Fix CSS alignment issue
 2025-04-09 14:23:54 — Refactor service layer logic
 2025-04-09 16:42:54 — Code cleanup and formatting
+2025-04-10 17:51:02 — Improve logging for debugging
