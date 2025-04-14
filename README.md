@@ -346,3 +346,4 @@
 2025-04-11 18:58:08 — Fix CSS alignment issue
 2025-04-11 15:12:12 — Fix CORS issue
 2025-04-14 14:55:38 — Add integration test for API endpoint
+2025-04-14 18:16:03 — Update JPA entity mappings
