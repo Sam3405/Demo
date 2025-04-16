@@ -359,3 +359,4 @@
 2025-04-15 17:33:55 — Add unit tests for service layer
 2025-04-15 11:47:43 — Code cleanup and formatting
 2025-04-16 14:24:16 — Improve logging for debugging
+2025-04-16 15:40:27 — Update Swagger documentation
