@@ -362,3 +362,4 @@
 2025-04-16 15:40:27 — Update Swagger documentation
 2025-04-17 18:08:48 — Fix CORS issue
 2025-04-17 18:22:36 — Improve exception handling
+2025-04-17 18:02:45 — Code cleanup and formatting
