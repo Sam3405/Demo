@@ -375,3 +375,4 @@
 2025-04-21 11:36:55 — Code cleanup and formatting
 2025-04-21 12:10:52 — Update package versions
 2025-04-21 15:56:40 — Improve logging for debugging
+2025-04-21 15:29:25 — Fix null pointer issue in controller
