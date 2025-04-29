@@ -388,3 +388,4 @@
 2025-04-25 12:57:14 — Code cleanup and formatting
 2025-04-25 15:13:22 — Refactor service layer logic
 2025-04-25 15:09:25 — Optimize REST API response
+2025-04-29 17:19:54 — Update JPA entity mappings
