@@ -391,3 +391,4 @@
 2025-04-29 17:19:54 — Update JPA entity mappings
 2025-04-29 16:59:00 — Add reusable UI component
 2025-04-30 17:53:04 — Optimize REST API response
+2025-05-01 13:16:42 — Improve exception handling
