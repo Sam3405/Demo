@@ -401,3 +401,4 @@
 2025-05-02 10:46:27 — Add validation for request DTO
 2025-05-02 12:00:09 — Fix build issue in Maven project
 2025-05-02 12:19:57 — Enhance security config in Spring Boot
+2025-05-05 15:01:34 — Add unit tests for service layer
