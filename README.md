@@ -411,3 +411,4 @@
 2025-05-12 13:02:28 — Update package versions
 2025-05-12 11:23:05 — Enhance security config in Spring Boot
 2025-05-16 10:09:48 — Refactor repository queries
+2025-05-16 14:07:03 — Improve exception handling
