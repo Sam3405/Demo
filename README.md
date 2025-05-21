@@ -417,3 +417,4 @@
 2025-05-20 17:08:10 — Add validation for request DTO
 2025-05-21 16:46:58 — Update JPA entity mappings
 2025-05-21 14:56:36 — Update JPA entity mappings
+2025-05-21 18:12:35 — Improve logging for debugging
