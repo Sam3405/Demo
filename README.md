@@ -419,3 +419,4 @@
 2025-05-21 14:56:36 — Update JPA entity mappings
 2025-05-21 18:12:35 — Improve logging for debugging
 2025-05-21 12:39:30 — Add integration test for API endpoint
+2025-05-21 13:52:19 — Improve exception handling
