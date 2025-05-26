@@ -449,3 +449,4 @@
 2025-05-26 18:22:44 — Fix null pointer issue in controller
 2025-05-26 14:16:59 — Enhance security config in Spring Boot
 2025-05-26 10:39:52 — Fix null pointer issue in controller
+2025-05-26 14:20:10 — Update JPA entity mappings
