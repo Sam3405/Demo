@@ -459,3 +459,4 @@
 2025-05-27 18:54:40 — Fix CORS issue
 2025-05-27 18:48:55 — Code cleanup and formatting
 2025-05-27 13:38:08 — Improve logging for debugging
+2025-05-27 13:05:23 — Enhance security config in Spring Boot
