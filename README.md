@@ -458,3 +458,4 @@
 2025-05-27 12:55:27 — Refactor service layer logic
 2025-05-27 18:54:40 — Fix CORS issue
 2025-05-27 18:48:55 — Code cleanup and formatting
+2025-05-27 13:38:08 — Improve logging for debugging
