@@ -452,3 +452,4 @@
 2025-05-26 14:20:10 — Update JPA entity mappings
 2025-05-27 11:11:02 — Update JPA entity mappings
 2025-05-27 11:54:29 — Add reusable UI component
+2025-05-27 10:42:25 — Refactor service layer logic
