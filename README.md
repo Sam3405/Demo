@@ -475,3 +475,4 @@
 2025-05-30 14:40:16 — Update JPA entity mappings
 2025-05-30 17:32:49 — Fix CSS alignment issue
 2025-05-30 15:28:30 — Enhance security config in Spring Boot
+2025-05-30 11:44:08 — Code cleanup and formatting
