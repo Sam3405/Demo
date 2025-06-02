@@ -479,3 +479,4 @@
 2025-05-30 13:49:50 — Improve exception handling
 2025-05-30 13:59:18 — Update package versions
 2025-05-30 17:07:54 — Optimize REST API response
+2025-06-02 15:59:53 — Refactor repository queries
