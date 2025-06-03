@@ -485,3 +485,4 @@
 2025-06-03 15:00:27 — Add integration test for API endpoint
 2025-06-03 16:20:50 — Optimize REST API response
 2025-06-03 13:50:07 — Fix CORS issue
+2025-06-03 17:43:04 — Update JPA entity mappings
