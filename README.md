@@ -481,3 +481,4 @@
 2025-05-30 17:07:54 — Optimize REST API response
 2025-06-02 15:59:53 — Refactor repository queries
 2025-06-03 17:48:17 — Improve exception handling
+2025-06-03 16:50:01 — Fix null pointer issue in controller
