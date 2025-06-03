@@ -482,3 +482,4 @@
 2025-06-02 15:59:53 — Refactor repository queries
 2025-06-03 17:48:17 — Improve exception handling
 2025-06-03 16:50:01 — Fix null pointer issue in controller
+2025-06-03 15:00:27 — Add integration test for API endpoint
