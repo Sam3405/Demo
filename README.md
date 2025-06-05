@@ -490,3 +490,4 @@
 2025-06-03 18:24:46 — Improve exception handling
 2025-06-03 16:16:01 — Fix CSS alignment issue
 2025-06-03 10:23:36 — Add validation for request DTO
+2025-06-05 18:32:12 — Fix build issue in Maven project
