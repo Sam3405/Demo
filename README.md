@@ -504,3 +504,4 @@
 2025-06-12 10:57:41 — Add validation for request DTO
 2025-06-12 10:22:47 — Update Swagger documentation
 2025-06-12 17:09:05 — Implement new feature in UI component
+2025-06-12 12:33:32 — Improve logging for debugging
