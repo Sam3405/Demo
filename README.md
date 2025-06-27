@@ -528,3 +528,4 @@
 2025-06-27 13:02:35 — Update package versions
 2025-06-27 17:04:44 — Update package versions
 2025-06-27 14:06:03 — Improve exception handling
+2025-06-27 15:01:32 — Enhance security config in Spring Boot
