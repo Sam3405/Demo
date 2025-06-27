@@ -523,3 +523,4 @@
 2025-06-20 11:36:23 — Update package versions
 2025-06-20 17:10:35 — Update package versions
 2025-06-27 17:42:27 — Update JPA entity mappings
+2025-06-27 10:48:15 — Update JPA entity mappings
