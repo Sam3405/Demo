@@ -543,3 +543,4 @@
 2025-07-07 15:46:07 — Update Swagger documentation
 2025-07-07 18:31:57 — Refactor service layer logic
 2025-07-07 12:47:34 — Add validation for request DTO
+2025-07-07 10:06:05 — Improve logging for debugging
