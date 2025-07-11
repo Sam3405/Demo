@@ -558,3 +558,4 @@
 2025-07-11 12:37:58 — Add unit tests for service layer
 2025-07-11 10:08:41 — Optimize REST API response
 2025-07-11 16:25:48 — Code cleanup and formatting
+2025-07-11 11:15:50 — Add validation for request DTO
