@@ -574,3 +574,4 @@
 2025-07-16 12:55:35 — Add reusable UI component
 2025-07-16 18:18:44 — Add reusable UI component
 2025-07-17 12:44:03 — Update JPA entity mappings
+2025-07-17 18:24:32 — Refactor repository queries
