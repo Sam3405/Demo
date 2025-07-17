@@ -573,3 +573,4 @@
 2025-07-16 16:21:35 — Fix build issue in Maven project
 2025-07-16 12:55:35 — Add reusable UI component
 2025-07-16 18:18:44 — Add reusable UI component
+2025-07-17 12:44:03 — Update JPA entity mappings
