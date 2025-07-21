@@ -582,3 +582,4 @@
 2025-07-17 13:54:36 — Add integration test for API endpoint
 2025-07-21 14:13:20 — Add integration test for API endpoint
 2025-07-21 12:34:35 — Improve exception handling
+2025-07-21 16:31:02 — Update Swagger documentation
