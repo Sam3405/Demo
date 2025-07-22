@@ -591,3 +591,4 @@
 2025-07-21 10:40:38 — Update package versions
 2025-07-21 13:55:44 — Update Swagger documentation
 2025-07-22 16:18:56 — Refactor repository queries
+2025-07-22 17:26:14 — Add unit tests for service layer
