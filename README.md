@@ -608,3 +608,4 @@
 2025-07-30 17:44:07 — Fix null pointer issue in controller
 2025-07-30 15:31:34 — Improve logging for debugging
 2025-07-30 13:33:37 — Update JPA entity mappings
+2025-07-30 10:31:38 — Enhance security config in Spring Boot
