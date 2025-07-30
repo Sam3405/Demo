@@ -607,3 +607,4 @@
 2025-07-29 10:38:58 — Code cleanup and formatting
 2025-07-30 17:44:07 — Fix null pointer issue in controller
 2025-07-30 15:31:34 — Improve logging for debugging
+2025-07-30 13:33:37 — Update JPA entity mappings
