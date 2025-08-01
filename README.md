@@ -617,3 +617,4 @@
 2025-08-01 13:33:48 — Update JPA entity mappings
 2025-08-01 11:35:35 — Code cleanup and formatting
 2025-08-01 15:35:45 — Improve React component performance
+2025-08-01 17:35:53 — Add validation for request DTO
