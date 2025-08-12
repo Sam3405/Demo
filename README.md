@@ -632,3 +632,4 @@
 2025-08-08 14:58:43 — Add validation for request DTO
 2025-08-08 18:28:07 — Refactor service layer logic
 2025-08-08 12:52:00 — Update package versions
+2025-08-12 11:59:52 — Optimize REST API response
