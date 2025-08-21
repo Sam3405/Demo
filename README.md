@@ -661,3 +661,4 @@
 2025-08-20 14:33:09 — Code cleanup and formatting
 2025-08-20 14:22:48 — Refactor repository queries
 2025-08-21 11:46:37 — Fix CSS alignment issue
+2025-08-21 11:55:36 — Add unit tests for service layer
