@@ -670,3 +670,4 @@
 2025-08-25 11:09:35 — Enhance security config in Spring Boot
 2025-08-28 14:17:28 — Fix null pointer issue in controller
 2025-08-28 13:11:45 — Fix null pointer issue in controller
+2025-08-28 12:01:03 — Add integration test for API endpoint
