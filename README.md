@@ -686,3 +686,4 @@
 2025-09-02 13:33:38 — Refactor service layer logic
 2025-09-03 10:10:00 — Update package versions
 2025-09-03 13:06:59 — Add validation for request DTO
+2025-09-03 18:13:45 — Improve exception handling
