@@ -685,3 +685,4 @@
 2025-09-01 13:26:18 — Improve logging for debugging
 2025-09-02 13:33:38 — Refactor service layer logic
 2025-09-03 10:10:00 — Update package versions
+2025-09-03 13:06:59 — Add validation for request DTO
