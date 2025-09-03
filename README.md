@@ -688,3 +688,4 @@
 2025-09-03 13:06:59 — Add validation for request DTO
 2025-09-03 18:13:45 — Improve exception handling
 2025-09-03 14:26:10 — Add integration test for API endpoint
+2025-09-03 10:07:22 — Enhance security config in Spring Boot
