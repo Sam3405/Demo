@@ -691,3 +691,4 @@
 2025-09-03 10:07:22 — Enhance security config in Spring Boot
 2025-09-04 17:06:30 — Update JPA entity mappings
 2025-09-04 16:30:12 — Add unit tests for service layer
+2025-09-04 11:55:33 — Improve exception handling
