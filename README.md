@@ -692,3 +692,4 @@
 2025-09-04 17:06:30 — Update JPA entity mappings
 2025-09-04 16:30:12 — Add unit tests for service layer
 2025-09-04 11:55:33 — Improve exception handling
+2025-09-04 17:24:00 — Add integration test for API endpoint
