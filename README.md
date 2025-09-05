@@ -699,3 +699,4 @@
 2025-09-04 18:46:50 — Improve logging for debugging
 2025-09-05 11:29:54 — Refactor service layer logic
 2025-09-05 11:50:01 — Fix CORS issue
+2025-09-05 18:30:24 — Enhance security config in Spring Boot
