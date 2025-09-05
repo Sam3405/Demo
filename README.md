@@ -698,3 +698,4 @@
 2025-09-04 10:13:17 — Update JPA entity mappings
 2025-09-04 18:46:50 — Improve logging for debugging
 2025-09-05 11:29:54 — Refactor service layer logic
+2025-09-05 11:50:01 — Fix CORS issue
