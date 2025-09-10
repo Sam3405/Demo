@@ -714,3 +714,4 @@
 2025-09-10 12:01:30 — Add validation for request DTO
 2025-09-10 12:25:00 — Improve exception handling
 2025-09-10 13:50:49 — Update Swagger documentation
+2025-09-10 14:27:19 — Optimize REST API response
