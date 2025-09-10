@@ -712,3 +712,4 @@
 2025-09-10 12:40:54 — Add reusable UI component
 2025-09-10 14:35:49 — Add unit tests for service layer
 2025-09-10 12:01:30 — Add validation for request DTO
+2025-09-10 12:25:00 — Improve exception handling
