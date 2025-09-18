@@ -729,3 +729,4 @@
 2025-09-18 17:14:52 — Update JPA entity mappings
 2025-09-18 11:55:47 — Improve React component performance
 2025-09-18 14:25:29 — Update JPA entity mappings
+2025-09-18 16:59:40 — Update Swagger documentation
