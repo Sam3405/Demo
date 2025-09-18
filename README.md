@@ -726,3 +726,4 @@
 2025-09-18 15:46:05 — Add integration test for API endpoint
 2025-09-18 12:14:56 — Add reusable UI component
 2025-09-18 11:46:56 — Improve logging for debugging
+2025-09-18 17:14:52 — Update JPA entity mappings
