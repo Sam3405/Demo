@@ -739,3 +739,4 @@
 2025-09-22 13:43:18 — Add integration test for API endpoint
 2025-09-22 15:28:14 — Optimize REST API response
 2025-09-22 12:40:26 — Fix null pointer issue in controller
+2025-09-22 14:33:42 — Add validation for request DTO
