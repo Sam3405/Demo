@@ -740,3 +740,4 @@
 2025-09-22 15:28:14 — Optimize REST API response
 2025-09-22 12:40:26 — Fix null pointer issue in controller
 2025-09-22 14:33:42 — Add validation for request DTO
+2025-09-23 10:48:13 — Update Swagger documentation
