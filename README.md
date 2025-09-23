@@ -741,3 +741,4 @@
 2025-09-22 12:40:26 — Fix null pointer issue in controller
 2025-09-22 14:33:42 — Add validation for request DTO
 2025-09-23 10:48:13 — Update Swagger documentation
+2025-09-23 16:31:53 — Fix CORS issue
