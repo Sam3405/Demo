@@ -775,3 +775,4 @@
 2025-10-09 10:30:36 — Refactor service layer logic
 2025-10-09 10:29:56 — Update Swagger documentation
 2025-10-09 11:55:49 — Fix null pointer issue in controller
+2025-10-09 14:57:38 — Fix null pointer issue in controller
