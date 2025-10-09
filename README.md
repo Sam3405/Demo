@@ -777,3 +777,4 @@
 2025-10-09 11:55:49 — Fix null pointer issue in controller
 2025-10-09 14:57:38 — Fix null pointer issue in controller
 2025-10-09 10:08:05 — Add validation for request DTO
+2025-10-09 18:58:24 — Update JPA entity mappings
