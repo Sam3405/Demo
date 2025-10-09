@@ -773,3 +773,4 @@
 2025-10-08 11:44:24 — Refactor repository queries
 2025-10-09 12:50:22 — Add integration test for API endpoint
 2025-10-09 10:30:36 — Refactor service layer logic
+2025-10-09 10:29:56 — Update Swagger documentation
