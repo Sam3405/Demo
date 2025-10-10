@@ -779,3 +779,4 @@
 2025-10-09 10:08:05 — Add validation for request DTO
 2025-10-09 18:58:24 — Update JPA entity mappings
 2025-10-10 11:17:32 — Update package versions
+2025-10-10 10:07:55 — Update Swagger documentation
