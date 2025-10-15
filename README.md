@@ -786,3 +786,4 @@
 2025-10-13 18:48:12 — Add validation for request DTO
 2025-10-13 17:16:13 — Update JPA entity mappings
 2025-10-13 13:41:33 — Fix build issue in Maven project
+2025-10-15 13:19:23 — Improve exception handling
