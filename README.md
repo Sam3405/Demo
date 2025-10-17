@@ -794,3 +794,4 @@
 2025-10-16 13:58:15 — Optimize REST API response
 2025-10-16 10:59:45 — Improve logging for debugging
 2025-10-16 18:39:02 — Add unit tests for service layer
+2025-10-17 17:54:20 — Add validation for request DTO
