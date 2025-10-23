@@ -801,3 +801,4 @@
 2025-10-22 17:48:37 — Fix CORS issue
 2025-10-23 16:12:39 — Update package versions
 2025-10-23 12:05:20 — Add reusable UI component
+2025-10-23 15:52:59 — Improve exception handling
