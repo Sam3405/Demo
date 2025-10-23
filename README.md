@@ -803,3 +803,4 @@
 2025-10-23 12:05:20 — Add reusable UI component
 2025-10-23 15:52:59 — Improve exception handling
 2025-10-23 14:35:16 — Add validation for request DTO
+2025-10-23 12:39:28 — Update JPA entity mappings
