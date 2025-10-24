@@ -806,3 +806,4 @@
 2025-10-23 12:39:28 — Update JPA entity mappings
 2025-10-23 10:12:05 — Fix CORS issue
 2025-10-24 11:55:37 — Improve logging for debugging
+2025-10-24 11:42:14 — Add unit tests for service layer
