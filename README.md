@@ -820,3 +820,4 @@
 2025-10-27 15:30:52 — Refactor service layer logic
 2025-10-27 13:09:31 — Update package versions
 2025-10-27 17:07:50 — Fix CSS alignment issue
+2025-10-27 18:37:28 — Update JPA entity mappings
