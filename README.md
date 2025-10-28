@@ -827,3 +827,4 @@
 2025-10-28 13:37:02 — Update package versions
 2025-10-28 14:15:42 — Update JPA entity mappings
 2025-10-28 15:52:13 — Implement new feature in UI component
+2025-10-28 17:57:04 — Fix null pointer issue in controller
