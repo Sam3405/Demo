@@ -822,3 +822,4 @@
 2025-10-27 17:07:50 — Fix CSS alignment issue
 2025-10-27 18:37:28 — Update JPA entity mappings
 2025-10-27 12:57:16 — Improve logging for debugging
+2025-10-28 15:21:14 — Update JPA entity mappings
