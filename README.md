@@ -859,3 +859,4 @@
 2025-11-13 18:51:40 — Enhance security config in Spring Boot
 2025-11-13 18:25:44 — Enhance security config in Spring Boot
 2025-11-13 17:39:48 — Fix null pointer issue in controller
+2025-11-13 13:34:10 — Improve exception handling
