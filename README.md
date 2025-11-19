@@ -878,3 +878,4 @@
 2025-11-19 12:41:24 — Update Swagger documentation
 2025-11-19 18:18:25 — Optimize REST API response
 2025-11-19 16:58:08 — Code cleanup and formatting
+2025-11-19 18:50:27 — Update JPA entity mappings
